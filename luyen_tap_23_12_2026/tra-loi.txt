@@ -1,0 +1,11 @@
+Họ tên : Vũ Minh Quân
+Mã sinh viên : B26DTCN184
+Lớp
+Mã đề A
+
+Câu 1 :Bởi vì liên kết đến file .css bị sai nên khi css nên k hiện màu , viết lại :<link rel="stylesheet" href="css/style.css" />
+Nếu chỉ sửa màu trong elements màu vẫn còn , muốn lưu lâu dài sửa ở external 
+
+Câu 2
+
+Câu 3
